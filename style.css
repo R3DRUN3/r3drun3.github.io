@@ -192,6 +192,15 @@ body {
     transform: scale(1.2);
 }
 
+.icon-gumroad {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    background-color: currentColor;
+    -webkit-mask: url("./images/gumroad.svg") no-repeat center / contain;
+    mask: url("./images/gumroad.svg") no-repeat center / contain;
+}
+
 @keyframes fadeIn {
     from { opacity: 0; transform: translateY(20px); }
     to { opacity: 1; transform: translateY(0); }
