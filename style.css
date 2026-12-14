@@ -201,6 +201,54 @@ body {
     mask: url("./images/gumroad.svg") no-repeat center / contain;
 }
 
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: clamp(0.75rem, 2vw, 1rem);
+    margin: clamp(1rem, 4vw, 2rem) 0;
+    text-align: left;
+    opacity: 0;
+    animation: fadeIn 1s ease-out 0.8s forwards;
+}
+
+.project {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem 1.25rem;
+    border-radius: 12px;
+    background: rgba(54, 211, 153, 0.05);
+    border: 1px solid rgba(54, 211, 153, 0.2);
+    color: var(--text-primary);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.project:hover {
+    background: rgba(54, 211, 153, 0.12);
+    border-color: var(--accent-primary);
+    transform: translateY(-3px);
+}
+
+.project-name {
+    font-family: 'Space Mono', monospace;
+    font-size: 1.1rem;
+    color: var(--accent-primary);
+}
+
+.project-desc {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    flex-grow: 1;
+}
+
+.project-lang {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    opacity: 0.8;
+}
+
 @keyframes fadeIn {
     from { opacity: 0; transform: translateY(20px); }
     to { opacity: 1; transform: translateY(0); }
